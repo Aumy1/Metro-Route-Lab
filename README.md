@@ -26,4 +26,3 @@ Run `./metro` for interactive station selection. The graph is undirected, uses p
 - A predecessor map reconstructs the full path.
 - Built-in tests check route length, path reconstruction, reverse travel, same-station journeys, unreachable stations and invalid weights.
 
-Created as a C++ learning project with AI-assisted development.
